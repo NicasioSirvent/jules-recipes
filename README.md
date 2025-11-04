@@ -20,6 +20,8 @@ A collection of AI-assisted development prompts and recipes for common programmi
 - Add input validation to this API endpoint // security improvements
 - Implement retry logic for flaky external API calls // improve reliability
 - Replace this deprecated library with a modern alternative // keeping code current
+- Dockerize this application for consistent development and deployment environments // for creating portable and scalable applications.
+- Implement internationalization (i18n) to support multiple languages // for applications targeting a global audience.
 
 ## Debugging
 - Help me fix {tal} error // from any repo where you're stuck on a runtime or build error
@@ -38,6 +40,8 @@ A collection of AI-assisted development prompts and recipes for common programmi
 - Check for infinite loops in this algorithm // algorithm debugging
 - Identify bottlenecks in this database query // SQL optimization
 - Debug why these tests pass locally but fail in CI // environment-specific issues
+- Analyze and optimize database queries that are causing performance bottlenecks // for improving application speed and efficiency.
+- Debug race conditions in a multithreaded application // for ensuring correctness in concurrent systems.
 
 ## Documentation
 - Write a README for this project // Any repo lacking a basic project overview
@@ -55,6 +59,8 @@ A collection of AI-assisted development prompts and recipes for common programmi
 - Document the deployment process // ops documentation
 - Create diagrams explaining this system // visual documentation
 - Add examples to this library's documentation // usage examples
+- Create a tutorial for getting started with the project // to help new users quickly learn the basics.
+- Document the project's coding style and conventions // to maintain a consistent and readable codebase.
 
 ## Testing
 - Add integration tests for this API endpoint Express, FastAPI, Django, Flask apps
@@ -73,6 +79,8 @@ A collection of AI-assisted development prompts and recipes for common programmi
 - Add contract tests for this API // API contract validation
 - Write security tests for this authentication flow // security validation
 - Create load tests for this service // performance under stress
+- Implement contract testing for microservices to ensure API compatibility // for maintaining reliable communication between services.
+- Add accessibility testing to the CI/CD pipeline // to ensure the application is usable by people with disabilities.
 
 ## Package Management
 - Upgrade my linter and autofix breaking config changes js/ts repos using ESLint or Prettier
@@ -90,6 +98,8 @@ A collection of AI-assisted development prompts and recipes for common programmi
 - Set up automated dependency updates // maintain current dependencies
 - Resolve conflicting dependency versions // dependency conflicts
 - Create a package distribution build // publishing packages
+- Configure a private package registry for internal libraries // for managing and sharing proprietary code.
+- Automate the process of updating dependencies and running regression tests // to keep the project up-to-date and stable.
 
 ## AI-Native Tasks
 - Analyze this repo and generate 3 feature ideas // Vision-stage or greenfield products
@@ -108,6 +118,8 @@ A collection of AI-assisted development prompts and recipes for common programmi
 - Suggest performance improvements for this algorithm // optimization
 - Analyze test coverage and suggest important areas to test // testing strategy
 - Find opportunities to apply functional programming concepts // code modernization
+- Use AI to generate code documentation in multiple languages // to make the project accessible to a global audience.
+- Automatically identify and refactor code that does not follow best practices // to improve code quality and maintainability.
 
 ## Context
 - Write a status update based on recent commits
@@ -122,6 +134,8 @@ A collection of AI-assisted development prompts and recipes for common programmi
 - Compile a list of decisions made this sprint // decision tracking
 - Summarize the key issues from recent support tickets // quality insights
 - Create a roadmap based on current development // planning
+- Generate a summary of code review comments to identify common issues // to help improve the development process.
+- Create a report on the project's technical debt and suggest a plan for addressing it // to improve the long-term health of the codebase.
 
 ## Fun & Experimental
 - Add a confetti animation when {tal} action succeeds // Frontend web apps with user delight moments
@@ -139,6 +153,8 @@ A collection of AI-assisted development prompts and recipes for common programmi
 - Create a meme generator based on this application // humor
 - Add a color-changing theme system // customization
 - Build an interactive tutorial within the application // user onboarding
+- Create a command-line tool that generates a random project name and logo // to help developers get started with new projects.
+- Add a feature that allows users to customize the application's theme // to provide a more personalized user experience.
 
 ## Start from Scratch
 - What's going on in this repo? // Great for legacy repos or onboarding onto unfamiliar code
@@ -157,3 +173,5 @@ A collection of AI-assisted development prompts and recipes for common programmi
 - Create a CLI tool for this common task // utility development
 - Build a static site generator for this content // publishing tools
 - Initialize a machine learning project with proper structure // ML project setup
+- Create a new project with a serverless architecture using AWS Lambda and API Gateway // for building scalable and cost-effective applications.
+- Set up a new project with a JAMstack architecture using Next.js and a headless CMS // for building fast and secure websites.
